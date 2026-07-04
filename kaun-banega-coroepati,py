@@ -2,6 +2,7 @@ import random
 
 # Questions, options, correct answers, and lifelines
 questions = [
+
     {
         "question": "Who was the first Prime Minister of India?",
         "options": ["1. Mahatma Gandhi", "2. Jawaharlal Nehru", "3. Sardar Patel", "4. Subhas Chandra Bose"],
@@ -22,9 +23,14 @@ questions = [
         "options": ["1. Virat Kohli", "2. MS Dhoni", "3. Sachin Tendulkar", "4. Kapil Dev"],
         "answer": 3,
     },
+     {
+        "question": "Which Indian cricketer is known as the 'King of Cricket'?",
+        "options": ["1. Virat Kohli", "2. MS Dhoni", "3. Sachin Tendulkar", "4. Kapil Dev"],
+        "answer": 1,
+    },
 ]
 
-prizes = [1000, 5000, 10000, 50000]  # Prize money for each question
+prizes = [1000, 5000, 10000, 50000, 100000]  # Prize money for each question
 
 # Lifeline: 50-50
 def use_5050(question):
